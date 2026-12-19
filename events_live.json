@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18T11:57:22.095Z",
- "asOf": "2026-12-17",
+ "generatedAt": "2026-12-19T11:27:55.016Z",
+ "asOf": "2026-12-18",
  "lookbackSessions": 10,
  "events": [
   {
@@ -8,8 +8,8 @@
    "name": "SPY RSI: overbought to sub-50 in 3 days",
    "target": "SPY",
    "status": "QUIET",
-   "detail": "RSI 48. Last trigger 2026-06-05.",
-   "current": 48,
+   "detail": "RSI 52.4. Last trigger 2026-06-05.",
+   "current": 52.4,
    "currentLabel": "RSI",
    "lastTrigger": "2026-06-05"
   },
