@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30T13:38:23.370Z",
- "asOf": "2026-12-29",
+ "generatedAt": "2026-12-31T13:52:22.152Z",
+ "asOf": "2026-12-30",
  "lookbackSessions": 10,
  "events": [
   {
@@ -8,8 +8,8 @@
    "name": "SPY RSI: overbought to sub-50 in 3 days",
    "target": "SPY",
    "status": "QUIET",
-   "detail": "RSI 55.3. Last trigger 2026-06-05.",
-   "current": 55.3,
+   "detail": "RSI 51.5. Last trigger 2026-06-05.",
+   "current": 51.5,
    "currentLabel": "RSI",
    "lastTrigger": "2026-06-05"
   },
@@ -18,8 +18,8 @@
    "name": "Cross-asset breadth crosses below 50% above 200d SMA",
    "target": "SPY",
    "status": "BELOW",
-   "detail": "Currently 17.9% above 200d SMA (below the 50% line, but the crossing is older than 10 sessions).",
-   "current": 17.9,
+   "detail": "Currently 14.3% above 200d SMA (below the 50% line, but the crossing is older than 10 sessions).",
+   "current": 14.3,
    "currentLabel": "% > 200d SMA",
    "lastTrigger": "2026-11-10"
   }
